@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Latihan PSAS Bahasa Inggris Kelas 6 – Athaya</title>
+<meta name="claude:search" content="Kuis interaktif latihan PSAS Bahasa Inggris kelas 6 SD dengan 40 soal pilihan ganda. Siswa menjawab, mengklik, lalu melihat penjelasan tiap soal; jawaban tidak bisa diubah dan ada skor akhir. Tampilan ramah ponsel, mirip aplikasi kuis belajar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EEF3FA;--card:#fff;--ink:#1B2733;--mut:#5B6B7B;--pri:#3556D6;--prid:#2842B0;--ok:#146F4A;--okb:#E2F5EC;--bad:#B73232;--badb:#FCEAEA;--line:#D5DEEA;--pas:#F1F5FF;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12171F;--card:#1B232E;--ink:#E8EEF5;--mut:#9FB0C2;--pri:#8AA2FF;--prid:#A9BAFF;--ok:#6FD6A3;--okb:#14352A;--bad:#FF8E8E;--badb:#3A1D1F;--line:#2C3846;--pas:#222C3A;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12171F;--card:#1B232E;--ink:#E8EEF5;--mut:#9FB0C2;--pri:#8AA2FF;--prid:#A9BAFF;--ok:#6FD6A3;--okb:#14352A;--bad:#FF8E8E;--badb:#3A1D1F;--line:#2C3846;--pas:#222C3A;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.55 'Nunito',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+#app{max-width:640px;margin:0 auto;padding:16px 16px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+h1{font-size:1.7rem;line-height:1.2;margin:0 0 6px;font-weight:800}
+.mut{color:var(--mut);font-size:.95rem}
+.name{font-weight:800;color:var(--pri);font-size:1.25rem;margin:10px 0 14px}
+ul.r{padding-left:1.2em;margin:12px 0 22px}ul.r li{margin:6px 0}
+.btn{display:block;width:100%;min-height:54px;border:0;border-radius:14px;background:var(--pri);color:#fff;font:800 1.05rem 'Nunito',system-ui,sans-serif;cursor:pointer}
+:root[data-theme="dark"] .btn{color:#10162B}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn{color:#10162B}}
+.btn:active{background:var(--prid)}
+.btn:focus-visible,.opt:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+.top{display:flex;justify-content:space-between;align-items:center;margin:4px 2px 8px;font-weight:800;font-size:.95rem}
+.bar{height:10px;background:var(--line);border-radius:6px;overflow:hidden;margin-bottom:14px}
+.bar i{display:block;height:100%;background:var(--pri);border-radius:6px;transition:width .3s}
+.ins{color:var(--mut);font-size:.9rem;margin:0 0 10px}
+.pas{background:var(--pas);border-left:5px solid var(--pri);border-radius:10px;padding:12px 14px;margin:0 0 14px;font-size:1.02rem;line-height:1.65}
+.q{font-weight:800;font-size:1.15rem;margin:0 0 14px;line-height:1.45}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;min-height:54px;text-align:left;background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 10px;font:600 1.05rem/1.4 'Nunito',system-ui,sans-serif;cursor:pointer}
+.opt .l{flex:none;width:30px;height:30px;border-radius:50%;background:var(--pas);display:grid;place-items:center;font-weight:800;font-size:.95rem}
+.opt:active:not(:disabled){border-color:var(--pri)}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--ok);background:var(--okb)}.opt.ok .l{background:var(--ok);color:var(--card)}
+.opt.bad{border-color:var(--bad);background:var(--badb)}.opt.bad .l{background:var(--bad);color:var(--card)}
+.opt.dim{opacity:.55}
+.fb{border-radius:14px;padding:14px 16px;margin:6px 0 14px;line-height:1.55}
+.fb.ok{background:var(--okb);color:var(--ink);border:1px solid var(--ok)}.fb.bad{background:var(--badb);color:var(--ink);border:1px solid var(--bad)}
+.fb b.h{display:block;font-size:1.1rem;margin-bottom:4px}.fb.ok b.h{color:var(--ok)}.fb.bad b.h{color:var(--bad)}
+.big{font-size:3.4rem;font-weight:800;line-height:1;color:var(--pri);margin:8px 0}
+.rev{margin:16px 0 22px;padding:0;list-style:none}.rev li{padding:10px 0;border-top:1px solid var(--line);font-size:1rem}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+const NAME="Athaya Muhammad Kamil";
+const P=[
+"**Our Camping Trip**\nLast month, my class went camping near a lake. We **(1. build)** ... a campfire before dark. Our teacher **(2. bring)** ... a big pot, and Hasan **(3. catch)** ... three fish. After dinner, we **(4. sing)** ... songs together. At night, I **(5. hear)** ... a strange sound from the forest.",
+"Last Monday, the school **(6. be)** ... closed because of a power cut. The students **(7. not come)** ... to class. The teachers **(8. have)** ... a meeting in the yard. At noon, the electricity **(9. come)** ... back, but nobody **(10. know)** ... why it stopped.",
+"**Ayu:** The science fair is next Monday. What will you show?\n**Bagas:** I will make a small volcano from clay.\n**Ayu:** Wow! Will you need any help?\n**Bagas:** Yes. My uncle will bring some baking soda and vinegar tomorrow.",
+"**GRAND OPENING!**\nBright Smile Bookstore will open on Saturday at 9 a.m. at Merdeka Street 12. There will be a 30% discount for all storybooks. The first 50 customers will get a free tote bag. A magician will perform at 10 a.m.",
+"**Rika’s Plan for Next Week**\nNext week, I will be very busy. On Monday, I will take a piano lesson. On Wednesday, I will visit the dentist with my mom. On Friday, I will join a cleaning day at school. Next Sunday, I will rest at home and watch my favorite cartoon.",
+"Mr. Anwar is a farmer in my village. Next month, he will plant corn in his field. His son will help him prepare the land. His wife will sell the corn at the market. They hope the harvest will be good.",
+"**Teacher:** Who will help me carry these books to the library?\n**Sinta:** I will help you, Ma’am.\n**Teacher:** Thank you. Will Dewi come too?\n**Sinta:** No. She will clean the board."];
+const S={0:"Lengkapi teks dengan bentuk kata kerja yang tepat. Gunakan simple past tense.",5:"Ubah kata kerja ke bentuk simple past (positif dan negatif).",10:"Baca dialog, lalu jawab pertanyaan.",12:"Susun kata-kata menjadi kalimat yang benar.",15:"Baca pengumuman, lalu jawab.",17:"Baca teks, lalu jawab.",20:"Baca teks, lalu jawab.",22:"Pilih jawaban yang tepat.",24:"Lengkapi dialog dengan kata tanya yang tepat.",28:"Pilih jawaban yang tepat.",31:"Baca dialog, lalu jawab.",34:"Tebak profesinya.",37:"Pilih jawaban yang tepat."};
+const g=n=>"The correct answer for number "+n+" is ....";
+// [passage, pertanyaan, opsi, indeks jawaban, penjelasan]
+const Q=[
+[0,g(1),["builded","built","builds","building"],1,"Ada “last month”, jadi kalimatnya lampau (simple past). Build termasuk kata kerja tak beraturan: build → built."],
+[0,g(2),["brang","brings","brought","bringed"],2,"Bring → brought. Ini kata kerja tak beraturan, jadi tidak ditambah -ed."],
+[0,g(3),["catched","catches","catching","caught"],3,"Catch → caught. Kalimatnya menceritakan kejadian lampau."],
+[0,g(4),["sang","sung","sings","singed"],0,"Sing → sang untuk simple past. “Sung” dipakai setelah have/has."],
+[0,g(5),["heared","heard","hears","hearing"],1,"Hear → heard. Kejadiannya sudah lewat (“at night” saat camping)."],
+[1,g(6),["was","is","were","be"],0,"“The school” tunggal dan kejadiannya lampau (last Monday), maka was."],
+[1,g(7),["do not come","did not came","did not come","not came"],2,"Negatif lampau: did not + kata kerja dasar. Setelah did not, kata kerja tidak berubah: come."],
+[1,g(8),["has","haved","having","had"],3,"Have → had. Kata kerja tak beraturan."],
+[1,g(9),["came","comed","coming","comes"],0,"Come → came. Kata kerja tak beraturan."],
+[1,g(10),["knowed","knew","knows","known"],1,"Know → knew untuk simple past."],
+[2,"What will Bagas make?",["A robot from paper.","A model of the moon.","A windmill from sticks.","A small volcano from clay."],3,"Bagas berkata, “I will make a small volcano from clay.”"],
+[2,"Who will bring baking soda and vinegar?",["Bagas","Ayu","Bagas’ uncle","Ayu’s teacher"],2,"“My uncle will bring …” — pamannya Bagas yang membawa."],
+[-1,"will - Mr. Hadi - our - teach - class - English\n\nThe correct arrangement is ....",["Mr. Hadi will teach our English class.","Mr. Hadi will our teach English class.","Mr. Hadi teach will our English class.","Will Mr. Hadi our teach English class."],0,"Pola future: Subject + will + kata kerja. Lalu our English class. Urutan kata sifat: our → English → class."],
+[-1,"they - paint - mural - will - on - a - the - wall\n\nThe correct arrangement is ....",["They paint will a mural on the wall.","They will paint a mural on the wall.","They will a mural paint on the wall.","Will they a mural paint on the wall."],1,"Subject (They) + will + verb (paint) + object (a mural) + tempat (on the wall)."],
+[-1,"the - bus - arrive - will - noon - at\n\nThe correct arrangement is ....",["The bus arrive will at noon.","The will bus arrive at noon.","The bus will at arrive noon.","The bus will arrive at noon."],3,"The bus (subject) + will arrive (kata kerja) + at noon (waktu)."],
+[3,"When will the bookstore open?",["On Friday at 9 a.m.","On Saturday at 10 a.m.","On Saturday at 9 a.m.","On Sunday at 9 a.m."],2,"Teks: “will open on Saturday at 9 a.m.” Jam 10 adalah waktu sulap."],
+[3,"Who will perform at 10 a.m.?",["A magician","A singer","The owner","A clown"],0,"“A magician will perform at 10 a.m.”"],
+[4,"What will Rika do on Wednesday?",["Take a piano lesson.","Visit the dentist.","Join a cleaning day.","Watch cartoons."],1,"“On Wednesday, I will visit the dentist with my mom.”"],
+[4,"When will she take a piano lesson?",["On Friday","On Sunday","On Wednesday","On Monday"],3,"“On Monday, I will take a piano lesson.”"],
+[4,"What will Rika do on Friday?",["Rest at home.","Visit the dentist.","Join a cleaning day at school.","Go shopping."],2,"“On Friday, I will join a cleaning day at school.”"],
+[5,"What will Mr. Anwar plant next month?",["Corn","Rice","Cassava","Chili"],0,"“Next month, he will plant corn in his field.”"],
+[5,"Who will sell the corn at the market?",["Mr. Anwar","His son","His neighbor","His wife"],3,"“His wife will sell the corn at the market.” His son hanya membantu menyiapkan lahan."],
+[-1,"There are no eggs at home. I ... some at the shop.",["bought","will buy","buys","will bought"],1,"Keputusan yang diambil saat itu juga memakai will + kata kerja dasar: will buy. “Will bought” salah karena setelah will harus kata kerja dasar."],
+[-1,"I’m very hungry. I think I ... a sandwich.",["made","makes","will make","will made"],2,"Setelah “I think I”, rencana spontan memakai will + kata kerja dasar: will make."],
+[-1,"**Ivan:** ... will the guests arrive?\n**Jeni:** They will arrive at 7 p.m.",["When","Where","Who","What"],0,"Jawabannya waktu (7 p.m.), jadi kata tanyanya When."],
+[-1,"**Kiki:** ... will you sit in the cinema?\n**Lulu:** I will sit beside Mia.",["Who","What","When","Where"],3,"Jawabannya tempat duduk (beside Mia), jadi Where."],
+[-1,"**Mira:** ... will you wear to the party?\n**Nina:** I will wear a blue dress.",["Where","What","Who","When"],1,"Jawabannya benda (a blue dress), jadi What."],
+[-1,"**Oki:** ... will drive us to the airport?\n**Pandu:** My cousin will.",["Where","When","Who","What"],2,"Jawabannya orang (my cousin), jadi Who."],
+[-1,"Tomorrow is a holiday. We ... to the beach.",["went","will go","goes","will went"],1,"“Tomorrow” menunjukkan masa depan: will + go. “Will went” salah."],
+[-1,"Next week, my parents ... their wedding anniversary.",["celebrated","celebrates","will celebrate","will celebrated"],2,"“Next week” = masa depan, jadi will + celebrate."],
+[-1,"The baby is crying. Mom ... him some milk in a minute.",["gave","gives","gived","will give"],3,"“In a minute” artinya sebentar lagi (masa depan): will give."],
+[6,"Who will help the teacher carry the books?",["Sinta","Dewi","The librarian","The principal"],0,"Sinta berkata, “I will help you, Ma’am.”"],
+[6,"Where will they take the books?",["To the canteen","To the classroom","To the library","To the field"],2,"Guru berkata, “carry these books to the library.”"],
+[6,"What will Dewi do?",["Carry the books.","Clean the board.","Go to the library.","Help the teacher."],1,"Sinta berkata, “She will clean the board.” She = Dewi."],
+[-1,"I write news stories for newspapers and magazines. I am a ....",["dentist","waiter","singer","reporter"],3,"Orang yang menulis berita adalah reporter (wartawan)."],
+[-1,"I build houses and buildings. I am a ....",["builder","farmer","pilot","cook"],0,"Builder = tukang bangunan, orang yang membangun rumah dan gedung."],
+[-1,"I sew clothes for my customers. I am a ....",["baker","tailor","driver","guard"],1,"Tailor = penjahit, orang yang menjahit pakaian."],
+[-1,"Mrs. Lia is a nurse. She ... patients in a clinic.",["help","helped","helps","will helped"],2,"Pekerjaan rutin memakai simple present. Subjek “she” tunggal, jadi kata kerja + s: helps."],
+[-1,"Mr. Dodi is a cook. He ... meals in a restaurant.",["prepared","prepare","will prepared","prepares"],3,"Pekerjaan rutin = simple present. “He” tunggal, maka prepares."],
+[-1,"Mrs. Gina is a pilot. She ... a plane to Bali every Monday.",["flies","fly","flew","will flew"],0,"“Every Monday” menunjukkan kebiasaan (simple present). “She” tunggal, maka flies."]];
+const $=document.getElementById("app"),L="ABCD",N=Q.length;
+const fmt=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\n/g,"<br>");
+const rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let i=0,score=0,done=false,wrong=[];
+function start(){i=0;score=0;wrong=[];$.innerHTML=`<div class="card"><h1>Latihan PSAS Bahasa Inggris</h1><div class="mut">Kelas 6 · ${N} soal pilihan ganda</div><div class="name">${NAME}</div><ul class="r"><li>Pilih satu jawaban, lalu penjelasannya langsung muncul.</li><li>Jawaban tidak bisa diubah dan tidak bisa kembali ke soal sebelumnya.</li><li>Setiap soal benar bernilai 2,5 poin. Nilai maksimal 100.</li></ul><button class="btn" id="go">Mulai</button></div>`;document.getElementById("go").onclick=show}
+function show(){
+ done=false;const[p,q,o,a]=Q[i];let ins="";for(const k in S)if(+k<=i)ins=S[k];
+ $.innerHTML=`<div class="top"><span>Soal ${i+1} dari ${N}</span><span>Benar: ${score}</span></div><div class="bar"><i style="width:${i/N*100}%"></i></div><div class="card"><p class="ins">${ins}</p>${p>=0?`<div class="pas">${fmt(P[p])}</div>`:""}<p class="q">${fmt(q)}</p><div id="o">${o.map((t,k)=>`<button class="opt" data-k="${k}"><span class="l">${L[k]}</span><span>${fmt(t)}</span></button>`).join("")}</div><div id="fb" hidden></div><button class="btn" id="nx" hidden>${i==N-1?"Lihat nilai":"Soal berikutnya"}</button></div>`;
+ scrollTo(0,0);
+ $.querySelectorAll(".opt").forEach(b=>b.onclick=()=>pick(+b.dataset.k));
+ document.getElementById("nx").onclick=()=>{i++;i<N?show():finish()}}
+function pick(k){
+ if(done)return;done=true;const a=Q[i][3],ok=k==a;if(ok)score++;else wrong.push(i);
+ $.querySelectorAll(".opt").forEach((b,j)=>{b.disabled=true;if(j==a)b.classList.add("ok");else if(j==k)b.classList.add("bad");else b.classList.add("dim")});
+ const f=document.getElementById("fb");f.hidden=false;f.className="fb "+(ok?"ok":"bad");
+ f.innerHTML=`<b class="h">${ok?"Benar!":"Belum tepat"}</b>${ok?"":`Jawaban yang benar: <b>${L[a]}. ${fmt(Q[i][2][a])}</b><br>`}${fmt(Q[i][4])}`;
+ const n=document.getElementById("nx");n.hidden=false;
+ n.scrollIntoView({behavior:rm?"auto":"smooth",block:"nearest"})}
+function finish(){
+ const pts=Math.round(score/N*1000)/10,m=pts>=90?"Luar biasa! Pertahankan ya.":pts>=75?"Bagus sekali! Sedikit lagi sempurna.":pts>=60?"Cukup baik. Pelajari lagi soal yang salah.":"Tetap semangat! Ulangi latihan dan baca penjelasannya.";
+ $.innerHTML=`<div class="card"><h1>Selesai, ${NAME.split(" ")[0]}!</h1><div class="mut">${NAME}</div><div class="big">${pts.toString().replace(".",",")}</div><div class="mut">Nilai dari 100 · ${score} benar dari ${N} soal</div><p>${m}</p>${wrong.length?`<b>Soal yang perlu dipelajari lagi:</b><ul class="rev">${wrong.map(w=>`<li><b>No. ${w+1}</b> — jawaban benar: ${fmt(Q[w][2][Q[w][3]])}</li>`).join("")}</ul>`:`<p><b>Semua soal benar!</b></p>`}<button class="btn" id="re">Ulangi dari awal</button></div>`;
+ scrollTo(0,0);document.getElementById("re").onclick=start}
+start();
+</script>
+</body>
+</html>
